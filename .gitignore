@@ -1,0 +1,11 @@
+bin/
+target/
+build/
+
+*.class
+*.log
+
+.settings/
+.metadata/
+
+.DS_Store
